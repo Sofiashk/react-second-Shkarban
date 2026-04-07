@@ -1,9 +1,8 @@
-import Card from "../Card/Card.jsx";
-import "./CardList.css";
+import Card from "../Card/Card";
 
-function CardList({ cards }) {
+const CardList = ({ cards }) => {
   return (
-    <div className="card-list">
+    <div className="flex flex-wrap justify-center">
       {cards.map((card) => (
         <Card
           key={card.id}
@@ -14,6 +13,6 @@ function CardList({ cards }) {
       ))}
     </div>
   );
-}
+};
 
 export default CardList;

@@ -1,12 +1,12 @@
-import CardList from "./components/CardList/CardList.jsx";
-import cardsData from "./data";
-
+import Card from "./components/Card/Card";
+import photo from "./assets/photo.jpg"; 
 function App() {
   return (
-    <div>
-      <h1 style={{ textAlign: "center" }}>Мої картки</h1>
-      <CardList cards={cardsData} />
-    </div>
+    <Card
+      name="Шкарбан Софія"
+      description="Лабораторні робота 15"
+      image={photo}
+    />
   );
 }
 
